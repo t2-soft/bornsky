@@ -1,6 +1,6 @@
 # Third-party attribution
 
-The Apache-2.0 license covers Bornsky's original code. It does not replace the
+The Apache-2.0 license covers BornSky's original code. It does not replace the
 licenses of third-party portions or dependencies.
 
 | Component | Where used | Source and terms |
