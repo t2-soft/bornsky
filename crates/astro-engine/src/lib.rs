@@ -1,4 +1,4 @@
-//! Bornsky's standalone calculation foundation.
+//! BornSky's standalone calculation foundation.
 //!
 //! Pure functions with explicit inputs: no network, database, account, catalog
 //! or system clock. Callers resolve civil time to UT1 and provide their chosen

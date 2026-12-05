@@ -1,19 +1,19 @@
-# Bornsky — Astrology calculation engine in Rust
+# BornSky — Astrology calculation engine in Rust
 
 A standalone **Rust astrology library** for planetary positions, natal charts
 (birth charts), tropical zodiac signs, house systems and astrological aspects.
-It is Bornsky's calculation foundation, licensed under **Apache-2.0**, with
+It is BornSky's calculation foundation, licensed under **Apache-2.0**, with
 inherited third-party notices. No account, API key, database or hosted service
 is needed to run the library.
 
 [Quick start](#run-it) · [Accuracy and limits](docs/accuracy.md) ·
 [Licensing](docs/licensing.md) · [Contributing](CONTRIBUTING.md)
 
-## Choose how to use Bornsky
+## Choose how to use BornSky
 
 | Rust calculation library | Hosted astrology API |
 | --- | --- |
-| Run calculations in your own application or infrastructure. | Integrate through Bornsky's commercial partner service. |
+| Run calculations in your own application or infrastructure. | Integrate through BornSky's commercial partner service. |
 | Numerical positions, houses, angles and aspects. | Hosted calculations and separately offered paid capabilities. |
 | You supply time conversion and geographic coordinates. | Explore available endpoints and access in the Developer Studio. |
 | [Run the example](#run-it). | [Open Developer Studio (preview)](https://bornsky-api-staging.bornsky-cloud.workers.dev/). |
@@ -23,13 +23,13 @@ is needed to run the library.
 **A calculation engine written in Rust, delivered through our Cloudflare-based
 partner API.**
 
-Bring astrology into your app or website through Bornsky's commercial hosted
+Bring astrology into your app or website through BornSky's commercial hosted
 service. Our partner API provides access to the Rust engine without operating
 your own calculation infrastructure.
 
 - **For developers:** explore the [Developer Studio (preview)](https://bornsky-api-staging.bornsky-cloud.workers.dev/).
-- **For businesses and partners:** [discuss API access and integration](https://bornsky.app/en#api-partnership).
-- **For personal charts and readings:** [visit Bornsky](https://bornsky.app/).
+- **For businesses and partners:** [discuss API access and integration](https://bornsky.app/en/features/astrology-api).
+- **For personal charts and readings:** [visit BornSky](https://bornsky.app/).
 
 The hosted API, paid services and interpretation catalogs are separate offerings
 and are not included in this Apache-2.0 library.
@@ -54,7 +54,7 @@ astrocartography products, premium workflows, HTTP servers, authentication,
 billing, databases, deployment configuration, websites and mobile apps.
 
 The library supplies numerical results, not personalized advice or a replacement
-for Bornsky's hosted products. It has no outbound requests or telemetry.
+for BornSky's hosted products. It has no outbound requests or telemetry.
 
 ## Run it
 
@@ -113,9 +113,9 @@ and [third-party notices](THIRD_PARTY_NOTICES.md). Original code is Apache-2.0;
 third-party portions retain their own notices. **Commercial use, modification
 and redistribution of the public calculation code are permitted**, including
 use in proprietary applications and competing hosted services, subject to the
-applicable licence conditions. You do not need a Bornsky subscription to use it.
+applicable licence conditions. You do not need a BornSky subscription to use it.
 
-The licence does not grant access to Bornsky's separate service code, catalogs,
+The licence does not grant access to BornSky's separate service code, catalogs,
 accounts or paid API, or trademark rights beyond the licence's attribution
 allowance. See [licensing and commercial boundaries](docs/licensing.md).
 
@@ -123,7 +123,7 @@ allowance. See [licensing and commercial boundaries](docs/licensing.md).
 
 For reproducible calculation bugs or library questions, [open a GitHub issue](https://github.com/t2-soft/bornsky/issues)
 with synthetic inputs, the library revision and expected numerical results.
-For hosted API access and partnerships, [contact Bornsky](https://bornsky.app/en#api-partnership).
+For hosted API access and partnerships, [contact BornSky](https://bornsky.app/en/features/astrology-api).
 See [SECURITY.md](SECURITY.md) for sensitive reports. Community support carries
 no response-time or service-level commitment.
 

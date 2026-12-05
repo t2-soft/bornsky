@@ -2,13 +2,13 @@
 
 ## Public calculation library
 
-Bornsky's original contributions in this repository are licensed under
+BornSky's original contributions in this repository are licensed under
 [Apache-2.0](../LICENSE). This is a permissive open-source licence, not a
 non-commercial, trial or source-available licence.
 
 You may use, modify and redistribute the calculation library, including in
 closed-source applications and commercial or competing hosted services. There
-is no requirement to subscribe to Bornsky, pay us royalties, disclose your
+is no requirement to subscribe to BornSky, pay us royalties, disclose your
 application source, or contribute your modifications back solely because you
 use this library. The licence includes a contributor patent grant with its
 stated scope and patent-litigation termination conditions.
@@ -37,7 +37,7 @@ our original code; it does not erase inherited notices.
 
 ## Separate paid services
 
-Bornsky's Cloudflare-based partner API is a separately operated commercial
+BornSky's Cloudflare-based partner API is a separately operated commercial
 service. API access, subscriptions, support and any service commitments are
 governed by the agreements for that service, not this software licence.
 
@@ -53,10 +53,10 @@ be withdrawn by later making this repository private.
 
 ## Name and attribution
 
-The software licence does not grant Bornsky trademark or branding rights beyond
+The software licence does not grant BornSky trademark or branding rights beyond
 the reasonable attribution uses stated in Apache-2.0 section 6. You may identify
 the library you use; do not imply that a fork or independent service is an
-official Bornsky product or is endorsed by Bornsky, IAU, SOFA, JPL or NASA.
+official BornSky product or is endorsed by BornSky, IAU, SOFA, JPL or NASA.
 
 ## Contributions and releases
 
